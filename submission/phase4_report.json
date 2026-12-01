@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-150736167244.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/project-50465ec8-48f4-4544-a11-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-241ee2",
+    "chat_replies": 3,
+    "instance": "695aa2ce",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " a I wellde the to lady pewive,\nAnd prootal nor aside in the daver up: whun own ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "6bf95177",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
